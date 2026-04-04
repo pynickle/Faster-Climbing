@@ -1,3 +1,13 @@
+## [3.0.0](https://github.com/pynickle/Faster-Climbing/compare/v2.0.0...v3.0.0) (2026-04-04)
+
+### ⚠ BREAKING CHANGES
+
+* port to 26.1
+
+### ✨ Features
+
+* port to 26.1 and remove the dependency on the architectury API ([ef5080c](https://github.com/pynickle/Faster-Climbing/commit/ef5080cce23e132eb08d6271a50d9b936962503c))
+
 ## [2.0.0](https://github.com/pynickle/Faster-Climbing/compare/v1.1.0...v2.0.0) (2025-12-23)
 
 ### ⚠ BREAKING CHANGES
