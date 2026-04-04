@@ -10,5 +10,7 @@
   "yacl3.config.faster_climbing:config.enableFasterDownward": "启用更快的向下爬梯",
   "yacl3.config.faster_climbing:config.enableFasterDownward.desc": "是否启用更快的向下爬梯。",
   "yacl3.config.faster_climbing:config.speedMultiplier": "速度乘量",
-  "yacl3.config.faster_climbing:config.speedMultiplier.desc": "速度乘量，乘以角度 sin 值，2.0 相当于 30 度为原始速度。"
+  "yacl3.config.faster_climbing:config.speedMultiplier.desc": "速度乘量，乘以角度 sin 值，2.0 相当于 30 度为原始速度。",
+  "yacl3.config.faster_climbing:config.enableScaffolding": "启用脚手架",
+  "yacl3.config.faster_climbing:config.enableScaffolding.desc": "在脚手架上享受快速攀爬。"
 }

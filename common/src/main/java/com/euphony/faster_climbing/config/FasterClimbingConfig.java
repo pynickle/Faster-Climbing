@@ -8,6 +8,7 @@ import dev.isxander.yacl3.api.Option;
 import dev.isxander.yacl3.api.YetAnotherConfigLib;
 import dev.isxander.yacl3.api.controller.BooleanControllerBuilder;
 import dev.isxander.yacl3.api.controller.DoubleSliderControllerBuilder;
+import dev.isxander.yacl3.api.controller.TickBoxControllerBuilder;
 import dev.isxander.yacl3.config.v2.api.ConfigClassHandler;
 import dev.isxander.yacl3.config.v2.api.SerialEntry;
 import dev.isxander.yacl3.config.v2.api.serializer.GsonConfigSerializerBuilder;
@@ -36,9 +37,14 @@ public class FasterClimbingConfig {
     private static final String FASTER_CLIMBING_CATEGORY = "faster_climbing";
 
 
-    @SerialEntry public boolean enableFasterUpward = true;
-    @SerialEntry public boolean enableFasterDownward = true;
-    @SerialEntry public double speedMultiplier = 2.0D;
+    @SerialEntry
+    public boolean enableFasterUpward = true;
+    @SerialEntry
+    public boolean enableFasterDownward = true;
+    @SerialEntry
+    public double speedMultiplier = 2.0D;
+    @SerialEntry
+    public boolean enableScaffolding = true;
 
     public static YetAnotherConfigLib makeScreen() {
         return YetAnotherConfigLib.create(HANDLER, (defaults, config, builder) -> {
@@ -64,6 +70,13 @@ public class FasterClimbingConfig {
                             .range(1.0, 30.0).step(0.5))
                     .build();
 
+            Option<Boolean> enableScaffoldingOpt = ConfigUtils.<Boolean>getGenericOption("enableScaffolding")
+                    .binding(defaults.enableScaffolding,
+                            () -> config.enableScaffolding,
+                            newVal -> config.enableScaffolding = newVal)
+                    .controller((TickBoxControllerBuilder::create))
+                    .build();
+
             return builder
                     .title(Component.translatable("yacl3.config.faster_climbing:config"))
                     .category(ConfigCategory.createBuilder()
@@ -71,7 +84,8 @@ public class FasterClimbingConfig {
                             .options(List.of(
                                     enableFasterUpwardOpt,
                                     enableFasterDownwardOpt,
-                                    speedMultiplierOpt
+                                    speedMultiplierOpt,
+                                    enableScaffoldingOpt
                             ))
                             .build())
                     .save(FasterClimbingConfig::save);

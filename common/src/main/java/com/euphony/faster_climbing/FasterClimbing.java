@@ -1,6 +1,5 @@
 package com.euphony.faster_climbing;
 
-import com.euphony.faster_climbing.client.ClientEvents;
 import com.euphony.faster_climbing.config.FasterClimbingConfig;
 import net.minecraft.resources.Identifier;
 
@@ -11,7 +10,6 @@ public final class FasterClimbing {
 
     public static void init() {
         FasterClimbingConfig.load();
-        ClientEvents.init();
     }
 
     public static Identifier prefix(String name) {
