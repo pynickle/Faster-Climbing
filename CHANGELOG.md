@@ -1,3 +1,5 @@
+## [4.0.0](https://github.com/pynickle/Faster-Climbing/compare/v3.0.0...v4.0.0) (2026-07-29)
+
 ## [3.0.0](https://github.com/pynickle/Faster-Climbing/compare/v2.0.0...v3.0.0) (2026-04-04)
 
 ### ⚠ BREAKING CHANGES
