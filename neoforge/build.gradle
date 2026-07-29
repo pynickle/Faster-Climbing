@@ -40,9 +40,7 @@ dependencies {
 
     neoForge "net.neoforged:neoforge:${rootProject.neoforge_version}"
     
-    implementation("dev.isxander:yet-another-config-lib:${yacl_version}+26.1-neoforge"){
-        exclude group: "net.neoforged.fancymodloader", module: "loader"
-    }
+    implementation("dev.isxander:yet-another-config-lib:${yacl_version}+26.2-neoforge")
 
     common(project(path: ":common")) { transitive false }
     shadowCommon(project(path: ":common", configuration: "transformProductionNeoForge")) { transitive false }
