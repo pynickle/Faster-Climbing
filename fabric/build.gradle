@@ -26,11 +26,11 @@ repositories {
 dependencies {
     minecraft "com.mojang:minecraft:${rootProject.architectury.minecraft}"
 
-    api "net.fabricmc:fabric-loader:$rootProject.fabric_loader_version"
+    api "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version}"
 
-    api "net.fabricmc.fabric-api:fabric-api:$rootProject.fabric_api_version"
+    api "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api_version}"
     
-    implementation "dev.isxander:yet-another-config-lib:${yacl_version}+26.2-fabric"
+    implementation "dev.isxander:yet-another-config-lib:${yacl_version}+${rootProject.minecraft_version}-fabric"
 
     implementation "com.terraformersmc:modmenu:${rootProject.modmenu_version}"
 
@@ -61,5 +61,5 @@ shadowJar {
 
     configurations = [project.configurations.shadowCommon]
     archiveClassifier = null
-    from rootProject.file("LICENSE.md")
+    from rootProject.file("LICENSE")
 }
