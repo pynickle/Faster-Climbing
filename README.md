@@ -31,7 +31,8 @@ Each Minecraft version lives on its own branch in this repository:
 
 | Minecraft Version | Branch | Java | Loaders | Status |
 | --- | --- | --- | --- | --- |
-| `26.3` | `master` | Java 25 | Fabric, NeoForge | Active (Primary) |
+| `26.4` | `master` | Java 25 | Fabric, NeoForge | Active (Primary) |
+| `26.3` | `26.3` | Java 25 | Fabric, NeoForge | Released as 5.0.0 |
 | `26.2` | `26.2` | Java 25 | Fabric, NeoForge | Released as 4.0.0 |
 | `26.1`–`26.1.2` | `26.1.2` | Java 25 | Fabric, NeoForge | Released as 3.0.0 |
 | `1.21.11` | `1.21.11` | Java 21 | Fabric, NeoForge | Released as 2.0.0 |
@@ -52,7 +53,7 @@ Each Minecraft version lives on its own branch in this repository:
 
 ## Development & Building
 
-- This branch (`master`) targets **Minecraft 26.3** on **Java 25** (Architectury multi-loader layout: `common`, `fabric`, `neoforge`; no Architectury API runtime dependency since 26.1, Gradle `9.9.3` pinned).
+- This branch (`master`) targets **Minecraft 26.4** on **Java 25** (Architectury multi-loader layout: `common`, `fabric`, `neoforge`; no Architectury API runtime dependency since 26.1, Gradle `9.9.3` pinned).
 - Compile all modules:
 
 ```powershell
