@@ -1,3 +1,13 @@
+## [6.0.0](https://github.com/pynickle/Faster-Climbing/compare/v5.0.0...v6.0.0) (2026-12-10)
+
+### ⚠ BREAKING CHANGES
+
+* port to 26.4
+
+### ✨ Features
+
+* port to 26.4 ([ec6fbda](https://github.com/pynickle/Faster-Climbing/commit/ec6fbda11fa49ff1d4719324fa47442e0c774517))
+
 ## [5.0.0](https://github.com/pynickle/Faster-Climbing/compare/v4.0.0...v5.0.0) (2026-12-10)
 
 ### ⚠ BREAKING CHANGES
