@@ -1,3 +1,21 @@
+## [5.0.0](https://github.com/pynickle/Faster-Climbing/compare/v4.0.0...v5.0.0) (2026-12-10)
+
+### ⚠ BREAKING CHANGES
+
+* port to 26.3
+
+### ✨ Features
+
+* port to 26.3 ([4657e4d](https://github.com/pynickle/Faster-Climbing/commit/4657e4dcb83e85d44a24c82d7792cb5d63b8f147))
+
+### 📚 Documentation
+
+* add README.md, update .gitignore ([ee3f140](https://github.com/pynickle/Faster-Climbing/commit/ee3f140197e9e0004cd8617cfd6a4ad519dbd23e))
+
+### 👷 CI/CD
+
+* **release:** add Node.js setup to release workflow ([3966be6](https://github.com/pynickle/Faster-Climbing/commit/3966be6b370015d67963f642816123c5e6d8bab8))
+
 ## [4.0.0](https://github.com/pynickle/Faster-Climbing/compare/v3.0.0...v4.0.0) (2026-07-29)
 
 ## [3.0.0](https://github.com/pynickle/Faster-Climbing/compare/v2.0.0...v3.0.0) (2026-04-04)
